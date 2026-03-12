@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Django Configuration & Logs
+*.log
+local_settings.py
+
+# Database (Keep your local test data out of version control)
+db.sqlite3
+db.sqlite3-journal
+
+# Media & Static Files (CRUCIAL for KYC!)
+# This prevents you from pushing user's uploaded face scans to GitHub
+/media/
+/staticfiles/
+static/
+
+# Environment Variables (Where your DB passwords and Secret Keys will live)
+.env
+.env.local
+.env.development
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
